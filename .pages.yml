@@ -1,0 +1,111 @@
+media:
+  input: static/assets
+  output: /assets
+
+content:
+  - name: site
+    label: Website copy
+    type: file
+    path: content/site.json
+    fields:
+      - { name: meta_title, label: "META TITLE: Nourish | Grown closer to home. Sold where lif…", type: string }
+      - { name: meta_description, label: "META DESCRIPTION: Nourish is building a food system from greenho…", type: text }
+      - { name: nav_01, label: "NAV: Greenhouse", type: string }
+      - { name: nav_02, label: "NAV: Benefit", type: string }
+      - { name: nav_03, label: "NAV: Shelf", type: string }
+      - { name: nav_04, label: "NAV: How it works", type: string }
+      - { name: nav_05, label: "NAV: Spaces", type: string }
+      - { name: nav_06, label: "NAV: Contact", type: string }
+      - { name: nav_07, label: "NAV: Menu", type: string }
+      - { name: hero_01, label: "HERO: Grown closer to home. Sold where life happens.", type: string }
+      - { name: hero_02, label: "HERO: Nourish brings fresh, organic-focused food and…", type: text }
+      - { name: hero_03, label: "HERO: Ontario, Canada", type: string }
+      - { name: greenhouse_01, label: "GREENHOUSE: 01 / The Greenhouse", type: string }
+      - { name: greenhouse_02, label: "GREENHOUSE: One Ontario automated greenhouse has already s…", type: string }
+      - { name: greenhouse_03, label: "GREENHOUSE: Most fresh produce travels thousands of kilome…", type: text }
+      - { name: greenhouse_04, label: "GREENHOUSE: Nourish works with local growers so the food o…", type: text }
+      - { name: greenhouse_05, label: "GREENHOUSE: Source 1", type: string }
+      - { name: greenhouse_06, label: "GREENHOUSE: Source 2", type: string }
+      - { name: greenhouse_07, label: "GREENHOUSE: Haven Greens’ results, as reported publicly", type: string }
+      - { name: greenhouse_08, label: "GREENHOUSE: First of its kindHaven Greens operates what it…", type: text }
+      - { name: greenhouse_09, label: "GREENHOUSE: Sold outHaven Greens reached full capacity and…", type: text }
+      - { name: greenhouse_10, label: "GREENHOUSE: On shelvesHaven Greens products are sold at Co…", type: text }
+      - { name: greenhouse_11, label: "GREENHOUSE: Lighter footprintHaven Greens reports up to 90…", type: text }
+      - { name: greenhouse_12, label: "GREENHOUSE: These figures describe Haven Greens’ own opera…", type: text }
+      - { name: benefit_01, label: "BENEFIT: 02 / The Benefit", type: string }
+      - { name: benefit_02, label: "BENEFIT: From greenhouse to lobby, the benefit reaches …", type: string }
+      - { name: benefit_03, label: "BENEFIT: A short, controlled supply chain only matters …", type: text }
+      - { name: benefit_04, label: "BENEFIT: Grown nearby", type: string }
+      - { name: benefit_05, label: "BENEFIT: Controlled-environment growing means consisten…", type: text }
+      - { name: benefit_06, label: "BENEFIT: A shorter cold chain", type: string }
+      - { name: benefit_07, label: "BENEFIT: Local production cuts food miles and extends s…", type: text }
+      - { name: benefit_08, label: "BENEFIT: Source 3", type: string }
+      - { name: benefit_09, label: "BENEFIT: Ready when you are", type: string }
+      - { name: benefit_10, label: "BENEFIT: Ready-to-eat greens, as Haven Greens sells the…", type: text }
+      - { name: benefit_11, label: "BENEFIT: Fair at the door", type: string }
+      - { name: benefit_12, label: "BENEFIT: Less spoilage leaves room to price fairly, wit…", type: text }
+      - { name: shelf_01, label: "SHELF: 03 / The Shelf", type: string }
+      - { name: shelf_02, label: "SHELF: Premium, organic-led, and good enough to buy t…", type: string }
+      - { name: shelf_03, label: "SHELF: The same units go into every site. What change…", type: text }
+      - { name: shelf_04, label: "SHELF: Organic-led, not organic-only: we only describ…", type: text }
+      - { name: shelf_05, label: "SHELF: Real ingredients you can pronounce", type: string }
+      - { name: shelf_06, label: "SHELF: Made close to where it is sold", type: string }
+      - { name: shelf_07, label: "SHELF: Priced like a store, not a minibar", type: string }
+      - { name: shelf_08, label: "SHELF: Good enough to buy twice", type: string }
+      - { name: shelf_09, label: "SHELF: Ready-to-eat and frozen meals", type: string }
+      - { name: shelf_10, label: "SHELF: Sandwiches, bowls, breakfast, soups and high-p…", type: text }
+      - { name: shelf_11, label: "SHELF: Local and premium producers", type: string }
+      - { name: shelf_12, label: "SHELF: Shelf space that small, quality-led brands can…", type: text }
+      - { name: shelf_13, label: "SHELF: Sandwiches, salads, wraps and fresh cut", type: string }
+      - { name: shelf_14, label: "SHELF: Made daily, dated, and marked down before they…", type: string }
+      - { name: shelf_15, label: "SHELF: Protein and functional snacks", type: string }
+      - { name: shelf_16, label: "SHELF: Bars, yogurt, nuts, jerky and better-for-you s…", type: string }
+      - { name: shelf_17, label: "SHELF: Kombucha and better drinks", type: string }
+      - { name: shelf_18, label: "SHELF: Kombucha, cold-pressed juice, functional sodas…", type: text }
+      - { name: shelf_19, label: "SHELF: Household essentials", type: string }
+      - { name: shelf_20, label: "SHELF: The small things people run out of at 11pm.", type: string }
+      - { name: shelf_21, label: "SHELF: No two sites get the same planogram. A student…", type: text }
+      - { name: how_it_works_01, label: "HOW IT WORKS: 04 / How it works", type: string }
+      - { name: how_it_works_02, label: "HOW IT WORKS: Fresh food, ready when you are.", type: string }
+      - { name: how_it_works_03, label: "HOW IT WORKS: A premium self-serve store, a curated assortme…", type: text }
+      - { name: how_it_works_04, label: "HOW IT WORKS: It sees", type: string }
+      - { name: how_it_works_05, label: "HOW IT WORKS: Cameras and shelf sensors record every item ta…", type: text }
+      - { name: how_it_works_06, label: "HOW IT WORKS: It learns", type: string }
+      - { name: how_it_works_07, label: "HOW IT WORKS: Assortment tunes to each building and each par…", type: string }
+      - { name: how_it_works_08, label: "HOW IT WORKS: It prices", type: string }
+      - { name: how_it_works_09, label: "HOW IT WORKS: Digital tags update remotely, so markdowns lan…", type: text }
+      - { name: how_it_works_10, label: "HOW IT WORKS: It restocks", type: string }
+      - { name: how_it_works_11, label: "HOW IT WORKS: Replenishment lists build themselves and each …", type: string }
+      - { name: how_it_works_12, label: "HOW IT WORKS: Less waste and fewer empty shelves, so what yo…", type: text }
+      - { name: spaces_01, label: "SPACES: 05 / In the Spaces we serve", type: string }
+      - { name: spaces_02, label: "SPACES: Built for the places people already are.", type: string }
+      - { name: spaces_03, label: "SPACES: Where we live and work: residential lobbies, f…", type: text }
+      - { name: store_01, label: "STORE: 06 / In the Store", type: string }
+      - { name: store_02, label: "STORE: Smart, simple and always open.", type: string }
+      - { name: store_03, label: "STORE: Our stores use AI recognition and a smart lock…", type: text }
+      - { name: store_04, label: "STORE: AI recognition", type: string }
+      - { name: store_05, label: "STORE: No RFID labels and no weight sensors, so new p…", type: text }
+      - { name: store_06, label: "STORE: Smart lock", type: string }
+      - { name: store_07, label: "STORE: The door opens when a valid card or phone is t…", type: text }
+      - { name: store_08, label: "STORE: Digital tags", type: string }
+      - { name: store_09, label: "STORE: Thirty electronic shelf labels per unit, updat…", type: string }
+      - { name: store_10, label: "STORE: Modular", type: string }
+      - { name: store_11, label: "STORE: Chilled, ambient and freezer modules cluster s…", type: text }
+      - { name: store_12, label: "STORE: For buildings and workplaces", type: string }
+      - { name: store_13, label: "STORE: Furniture, not a vending machine.", type: string }
+      - { name: store_14, label: "STORE: A premium amenity at no cost to the property", type: string }
+      - { name: store_15, label: "STORE: A compact footprint that fits lobbies, mail ro…", type: string }
+      - { name: store_16, label: "STORE: Wood enclosure, warm lighting, finishes matche…", type: string }
+      - { name: store_17, label: "STORE: Daily and weekly restocking, maintenance and s…", type: string }
+      - { name: store_18, label: "STORE: Open to residents and staff around the clock", type: string }
+      - { name: contact_01, label: "CONTACT: 07 / Contact", type: string }
+      - { name: contact_02, label: "CONTACT: Bring Nourish to your building.", type: string }
+      - { name: contact_03, label: "CONTACT: Property owners, employers and producers who w…", type: text }
+      - { name: contact_04, label: "CONTACT: charles@eatnourish.ca", type: string }
+      - { name: contact_05, label: "CONTACT: Real food, right where life already happens.", type: string }
+      - { name: contact_06, label: "CONTACT: eatnourish.ca", type: string }
+      - { name: contact_07, label: "CONTACT: Sources", type: string }
+      - { name: contact_08, label: "CONTACT: Hoogendoorn, Haven Greens project", type: string }
+      - { name: contact_09, label: "CONTACT: Retail Insider, March 2026", type: string }
+      - { name: contact_10, label: "CONTACT: CPMA 2026 exhibitor profile, Haven Greens", type: string }
+      - { name: contact_11, label: "CONTACT: Haven Greens figures are drawn from public sou…", type: text }
